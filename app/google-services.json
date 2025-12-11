@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "768564717184",
+    "firebase_url": "https://pmob053-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob053",
+    "storage_bucket": "pmob053.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768564717184:android:d70e0990b8b2051dbb2865",
+        "android_client_info": {
+          "package_name": "com.example.pmobpert8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_9ASi6ceXmuQfJF-YasbAIyOM4v1g8qY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768564717184:android:535bd7bb0307f0dcbb2865",
+        "android_client_info": {
+          "package_name": "com.pert8lprak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_9ASi6ceXmuQfJF-YasbAIyOM4v1g8qY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
